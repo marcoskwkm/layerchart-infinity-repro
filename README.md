@@ -1,6 +1,6 @@
 # layerchart: Voronoi tooltip writes `<path d="M-Infinity,…">`
 
-A radial `LineChart` with `tooltip: { context: { mode: 'voronoi' } }` and the
+With layerchart 2.17.1, a radial `LineChart` with `tooltip: { context: { mode: 'voronoi' } }` and the
 default `radius` (`Infinity`) renders one disabled `CircleClipPath` per Voronoi
 cell. `ClipPath.svg.svelte` writes its `<clipPath><path d>` even when
 `disabled`, and `CircleClipPath` builds that path from `r = Infinity`:
